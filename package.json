@@ -1,0 +1,21 @@
+{
+  "name": "fsd_mt2_shubhamtiwari_2503202001143",
+  "version": "1.0.0",
+  "description": "Product Inventory Management API - FSD Workshop-1, MT-2 Practical, Set C",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "mongoose",
+    "rest-api"
+  ],
+  "author": "Shubham Tiwari",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  }
+}
